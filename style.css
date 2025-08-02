@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Marhey:wght@500&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  background: linear-gradient(-45deg, #ffdde1, #ee9ca7, #ffd6e1, #f5c6ec);
+  background-size: 400% 400%;
+  animation: gradientFlow 15s ease infinite;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Marhey', cursive;
+  overflow: hidden;
+}
+
+@keyframes gradientFlow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.start-screen, .message-container {
+  text-align: center;
+  padding: 30px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 0 30px rgba(255, 105, 180, 0.6);
+  animation: fadeIn 2s ease;
+}
+
+.start-screen h2 {
+  font-size: 2rem;
+  color: #e91e63;
+  margin-bottom: 20px;
+}
+
+#revealBtn {
+  background-color: #ff4081;
+  color: white;
+  border: none;
+  padding: 15px 35px;
+  border-radius: 30px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#revealBtn:hover {
+  background-color: #d81b60;
+  transform: scale(1.1);
+}
+
+.message-container {
+  display: none;
+}
+
+.message-container.show {
+  display: block;
+  animation: fadeIn 2s ease-in-out;
+}
+
+h1 {
+  color: #ff1493;
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+  font-family: 'Great Vibes', cursive;
+  animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 10px #ff69b4; }
+  to { text-shadow: 0 0 20px #ff1493, 0 0 30px #ff69b4; }
+}
+
+.message {
+  color: #ad1457;
+  font-size: 1.4rem;
+  line-height: 2;
+  margin-bottom: 20px;
+}
+
+.quote {
+  font-size: 1.1rem;
+  color: #880e4f;
+  font-style: italic;
+}
+
+.hidden {
+  display: none;
+}
+
+.heart {
+  position: absolute;
+  font-size: 2rem;
+  animation: float 6s linear forwards;
+  pointer-events: none;
+  opacity: 0.8;
+}
+
+@keyframes float {
+  to {
+    transform: translateY(-100vh);
+    opacity: 0;
+  }
+}
